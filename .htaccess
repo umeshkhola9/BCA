@@ -1,5 +1,0 @@
-# GitHub Pages does not process .htaccess files.
-# The repository's 404.html is automatically served for missing paths
-# and GitHub Pages returns an HTTP 404 response for those paths.
-# URL redirects and rewrites must be configured using GitHub Pages/Jekyll
-# or a supported redirect service, not Apache directives.
